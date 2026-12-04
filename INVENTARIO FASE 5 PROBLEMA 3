@@ -1,0 +1,16 @@
+articulos=["Bobina Mazda", "Bobina Toyota", "Bobina Renault", "Bobina Chevrolet", "Bobina Hyundai"]
+stock_actual = [
+    [2, 1, 3, 3, 5]
+  ]
+stock_minimo = [
+    [5, 4, 8, 8, 6]
+]
+def pedido_proveedor(stock_actual, stock_minimo):
+    for stock in range (5):
+        if stock_actual[0][stock]<stock_minimo[0][stock]:
+         cantidad_a_pedir = stock_minimo[0][stock] - stock_actual[0][stock]
+         print("Cantidad a pedir al proveedor de", articulos[stock], ":", cantidad_a_pedir)
+        else:
+            print("Cantidad a pedir al proveedor de", articulos[stock], ":", 0)
+
+pedido_proveedor(stock_actual, stock_minimo)
